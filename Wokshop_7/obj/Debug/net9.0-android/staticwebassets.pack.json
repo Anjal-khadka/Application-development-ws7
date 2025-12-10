@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\Wokshop_7.styles.css",
+      "PackagePath": "staticwebassets\\Wokshop_7.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7\\wwwroot\\images\\Student.jpg",
+      "PackagePath": "staticwebassets\\images\\Student.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7\\wwwroot\\images\\college.jpg",
+      "PackagePath": "staticwebassets\\images\\college.jpg"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Wokshop_7.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Wokshop_7.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.Wokshop_7.props",
+      "PackagePath": "build\\Wokshop_7.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.Wokshop_7.props",
+      "PackagePath": "buildMultiTargeting\\Wokshop_7.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.Wokshop_7.props",
+      "PackagePath": "buildTransitive\\Wokshop_7.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

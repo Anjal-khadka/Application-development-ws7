@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\Wokshop_7.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Wokshop_7.Shared.3g5jge93ml.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\USER\\Documents\\Application development\\workshop4\\Wokshop_7\\Wokshop_7.Shared\\wwwroot\\images\\College.jpg",
+      "PackagePath": "staticwebassets\\images\\College.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Wokshop_7.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Wokshop_7.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Wokshop_7.Shared.props",
+      "PackagePath": "build\\Wokshop_7.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Wokshop_7.Shared.props",
+      "PackagePath": "buildMultiTargeting\\Wokshop_7.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Wokshop_7.Shared.props",
+      "PackagePath": "buildTransitive\\Wokshop_7.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

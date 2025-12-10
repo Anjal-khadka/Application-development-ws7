@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wokshop_7", "Wokshop_7\Wokshop_7.csproj", "{C868312E-2F79-4164-B7ED-F45A6201FA59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wokshop_7.Shared", "Wokshop_7.Shared\Wokshop_7.Shared.csproj", "{100D1891-0B2F-459D-8202-A6E03F40790C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wokshop_7.Web", "Wokshop_7.Web\Wokshop_7.Web.csproj", "{CC0B2410-7913-440F-8B53-7A277B2F8FAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C868312E-2F79-4164-B7ED-F45A6201FA59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C868312E-2F79-4164-B7ED-F45A6201FA59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C868312E-2F79-4164-B7ED-F45A6201FA59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C868312E-2F79-4164-B7ED-F45A6201FA59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{100D1891-0B2F-459D-8202-A6E03F40790C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{100D1891-0B2F-459D-8202-A6E03F40790C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{100D1891-0B2F-459D-8202-A6E03F40790C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{100D1891-0B2F-459D-8202-A6E03F40790C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC0B2410-7913-440F-8B53-7A277B2F8FAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC0B2410-7913-440F-8B53-7A277B2F8FAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC0B2410-7913-440F-8B53-7A277B2F8FAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC0B2410-7913-440F-8B53-7A277B2F8FAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
